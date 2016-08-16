@@ -14,7 +14,7 @@ PHP Text Analysis provides a variety of tools for :
  * Downloaders - Downloads 3rd party data files from the web 
  * Filters - A set of tools for normalizing the terms and tokens before data analysis begins
  * Phonetics - Phonetic algorithms for fixing data. Helpful when you need to perform record linkage tasks with PHP
- * Ngrams - PHP code for generating NGrams from a given set of tokens or terms
+ * [Ngrams](/yooper/php-text-analysis/wiki/NGram-Generation-using-PHP) - PHP code for generating NGrams from a given set of tokens or terms
  * Stemmers - Several stemmers are available for normalizing the data sets prior to further analysis
  * Tokenizers - A common set of tokenizers is availble for breaking up the corpus into tokens or sentences
  * Utilities - helper utilities for manipulating text data
