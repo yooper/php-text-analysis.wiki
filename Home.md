@@ -10,7 +10,7 @@ PHP Text Analysis provides a variety of tools for :
  * Collections - data structures for managing documents during analysis
  * Collocation - helps you find terms that co-occur more often than would be expected by chance. 
  * Console - a command line interface for performing base indexing and text mining analysis with PHP
- * Entity Extraction - helps you find entities such as people, places and dates
+ * [Entity Extraction](/yooper/php-text-analysis/wiki/Entity-Extraction-with-PHP) - helps you find entities such as people, places and dates
  * Downloaders - Downloads 3rd party data files from the web 
  * Filters - A set of tools for normalizing the terms and tokens before data analysis begins
  * Phonetics - Phonetic algorithms for fixing data. Helpful when you need to perform record linkage tasks with PHP
