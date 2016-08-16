@@ -6,7 +6,18 @@ The frequency distribution is a great way to find out how frequently or in-frequ
 $tokenizer = new GeneralTokenizer()
 $tokens = $tokenizer->tokenize("time flies like an arrow and an arrow flies like time");
 $freqDist = new FreqDist($tokens);
-$freqDist->getHapaxes(); //Get the Hapaxes
+
+/*
+* Get the Hapaxes, all the terms with a frequency count of 1
+*/
+$freqDist->getHapaxes(); 
+
+/*
+* get the corpus size
+*/ 
 $freqDist->getTotalTokens()
+/**
+* Get the size of the vocabulary
+*/
 $freqDist->getTotalUniqueTokens();
 ```
