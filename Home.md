@@ -6,7 +6,7 @@ PHP Text Analysis provides a variety of tools for :
  * Analysis
    * Date Analysis - use to extract dates from a given corpus
    * [Frequency Distribution](/yooper/php-text-analysis/wiki/PHP-Frequency-Distribution) - provides you with the basic tools to do simple analysis and is used as a base for many other algorithms
-   * Keyword Extraction (RAKE) - use the RAKE algorithm to rapidly automate keyword extraction 
+   * [Rapid Automatic Keyword Extraction (RAKE)](/yooper/php-text-analysis/wiki/PHP-Rapid-Automatic-Keyword-Extraction) - use the RAKE algorithm to rapidly automate keyword extraction 
  * Collections - data structures for managing documents during analysis
  * [Collocation](/yooper/php-text-analysis/wiki/PHP-Collocation) - helps you find terms that co-occur more often than would be expected by chance. 
  * Console - a command line interface for performing base indexing and text mining analysis with PHP
@@ -26,4 +26,11 @@ PHP Text Analysis is a light weight Information Retrieval and NLP library built 
  * Engines
  * Indexes
  * Query
+
+# Suggestions on Performance
+Performance is always very challenging. Here are a couple suggestions on how to improve the speed of your code.
+* Use the whitespace tokenizer, it works better than the general tokenizer
+* Use the filter classes on the whole text/corpus, avoid the applyTranformation method calls within the TokenDoc class. They are useful when each token must be validated or transformed. A lot of the filter classes have been re-written to better support the above approach
+
+
  
