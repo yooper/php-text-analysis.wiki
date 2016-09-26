@@ -8,7 +8,8 @@ PHP Text Analysis provides a variety of tools for :
    * [Frequency Distribution](/yooper/php-text-analysis/wiki/PHP-Frequency-Distribution) - provides you with the basic tools to do simple analysis and is used as a base for many other algorithms
    * [Rapid Automatic Keyword Extraction (RAKE)](/yooper/php-text-analysis/wiki/PHP-Rapid-Automatic-Keyword-Extraction) - use the RAKE algorithm to rapidly automate keyword extraction 
  * Collections - data structures for managing documents during analysis
- * [Collocation](/yooper/php-text-analysis/wiki/PHP-Collocation) - helps you find terms that co-occur more often than would be expected by chance. 
+ * [Collocation](/yooper/php-text-analysis/wiki/PHP-Collocation) - helps you find terms that co-occur more often than would be expected by chance.
+ * [Comparison](/yooper/php-text-analysis/wiki/PHP-Text-Comparisons) - Algorithms for comparing text and text documents
  * Console - a command line interface for performing base indexing and text mining analysis with PHP
  * [Entity Extraction](/yooper/php-text-analysis/wiki/Entity-Extraction-with-PHP) - helps you find entities such as people, places and dates
  * Downloaders - Downloads 3rd party data files from the web 
