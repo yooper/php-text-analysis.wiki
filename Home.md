@@ -10,7 +10,7 @@ PHP Text Analysis provides a variety of tools for :
  * Collections - data structures for managing documents during analysis
  * [Collocation](/yooper/php-text-analysis/wiki/PHP-Collocation) - helps you find terms that co-occur more often than would be expected by chance.
  * [Comparisons](/yooper/php-text-analysis/wiki/PHP-Text-Comparisons) - Algorithms for comparing text and text documents
- * Console - a command line interface for performing base indexing and text mining analysis with PHP
+ * [Console](/yooper/php-text-analysis/wiki/Console) - a command line interface for performing base indexing and text mining analysis with PHP
  * [Entity Extraction](/yooper/php-text-analysis/wiki/Entity-Extraction-with-PHP) - helps you find entities such as people, places and dates
  * Downloaders - Downloads 3rd party data files from the web 
  * Filters - A set of tools for normalizing the terms and tokens before data analysis begins
