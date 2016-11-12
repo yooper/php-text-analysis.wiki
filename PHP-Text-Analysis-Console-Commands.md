@@ -1,1 +1,1 @@
-# Console Commands
+PHP Text Analysis provides several commands to make downloading of data sets easier. 
