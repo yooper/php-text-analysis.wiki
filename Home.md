@@ -33,5 +33,12 @@ Performance is always very challenging. Here are a couple suggestions on how to 
 * Use the whitespace tokenizer, it works better than the general tokenizer
 * Use the filter classes on the whole text/corpus, avoid the applyTranformation method calls within the TokenDoc class. They are useful when each token must be validated or transformed. A lot of the filter classes have been re-written to better support the above approach
 
+# Running the unit tests
+In order to run all the unit tests successfully you must have JAVA installed. Here is the command used to run all the tests. 
+```
+JAVA_HOME=/opt/jdk1.8.0_111/bin/java ./vendor/bin/phpunit
+```
+
+
 
  
