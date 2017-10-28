@@ -34,3 +34,19 @@ The call to **freq_dist** returns a [FreqDist](https://github.com/yooper/php-tex
 $freqDist = freq_dist(tokenize($text));
 ```
 
+### Ngram Generation
+By default bigrams are generated.
+```php
+$bigrams = ngrams($tokens);
+```
+Customize the ngrams
+```php
+// create trigrams with a pipe delimiter in between each word
+$trigrams = ngrams($tokens,3, '|');
+```
+
+
+
+
+
+
