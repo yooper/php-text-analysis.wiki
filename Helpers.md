@@ -1,4 +1,4 @@
-## Helpers
+# Helpful Shortcut Methods
 
 Helpers help simplify the process of text analysis. 
 
