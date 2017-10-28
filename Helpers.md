@@ -2,7 +2,7 @@
 
 Helpers help simplify the process of text analysis. 
 
-**Tokenization**
+### Tokenization
 ```php
 $tokens = tokenize($text);
 ```
@@ -13,12 +13,10 @@ $tokens = tokenize($text, \TextAnalysis\Tokenizers\PennTreeBankTokenizer::class)
 ```
 The default tokenizer is **\TextAnalysis\Tokenizers\GeneralTokenizer::class** . Some tokenizers require parameters to be set upon instantiation. 
 
-**Frequency Distributions**
+### Frequency Distributions
 
 The call to **freq_dist** returns a [FreqDist](https://github.com/yooper/php-text-analysis/blob/master/src/Analysis/FreqDist.php) instance. 
 ```php
 $freqDist = freq_dist(tokenize($text));
 ```
-
-
 
