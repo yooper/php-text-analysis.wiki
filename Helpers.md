@@ -13,6 +13,20 @@ $tokens = tokenize($text, \TextAnalysis\Tokenizers\PennTreeBankTokenizer::class)
 ```
 The default tokenizer is **\TextAnalysis\Tokenizers\GeneralTokenizer::class** . Some tokenizers require parameters to be set upon instantiation. 
 
+### Normalization
+By default, **normalize_tokens** uses the function **strtolower** to lowercase all the tokens. To customize
+the normalize function, pass in either a function or a string to be used by array_map. 
+
+```php
+$normalizedTokens = normalize_tokens(array $tokens); 
+```
+
+```php
+$normalizedTokens = normalize_tokens(array $tokens, 'mb_strtolower');
+
+$normalizedTokens = normalize_tokens(array $tokens, function($token){ return mb_strtoupper($token); });
+```
+
 ### Frequency Distributions
 
 The call to **freq_dist** returns a [FreqDist](https://github.com/yooper/php-text-analysis/blob/master/src/Analysis/FreqDist.php) instance. 
