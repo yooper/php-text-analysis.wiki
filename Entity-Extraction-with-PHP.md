@@ -6,7 +6,7 @@ There are two ways to install the Stanford's NER jar files
 
 2. Install the files by running the following command 
 ```php 
-php textconsole pta:package:install stanford_ner
+php textconsole pta:package:install stanford_ner_tagger
 ```
 If you install with this method, the jar and classifier will automatically be detected. 
 
